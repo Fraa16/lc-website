@@ -7,7 +7,7 @@ import { Calendar } from './ui/icons';
 import { Reveal } from './ui/Reveal';
 import { anchorClass } from './ui/SectionHeader';
 
-/** The shared 60-minute event, the same link on every Leibinn site. VITE_CALENDLY_URL overrides it. */
+/** The shared 30-minute event, the same link on every Leibinn site. VITE_CALENDLY_URL overrides it. */
 const CALENDLY_URL =
   import.meta.env.VITE_CALENDLY_URL?.trim() || 'https://calendly.com/beratung-leibinn-consulting/60min';
 
@@ -43,8 +43,8 @@ export default function BookingSection() {
           </h2>
           <p className="mt-4 text-[16px] leading-[1.55] text-cream/72 lg:mt-[26px] lg:max-w-[440px] lg:text-[18px]">
             {desktop
-              ? '60 Minuten per Video oder Telefon. Kostenfrei und unverbindlich, direkt mit Cedrik Leibinn.'
-              : '60 Minuten per Video oder Telefon. Kostenfrei, direkt mit Cedrik Leibinn.'}
+              ? '30 Minuten per Video oder Telefon. Kostenfrei und unverbindlich, direkt mit Cedrik Leibinn.'
+              : '30 Minuten per Video oder Telefon. Kostenfrei, direkt mit Cedrik Leibinn.'}
           </p>
 
           {desktop ? (
@@ -126,7 +126,7 @@ function BookingCard({ desktop }: { desktop: boolean }) {
       <div className="flex flex-col gap-2 lg:gap-2.5">
         <h3 className="text-[26px] font-medium leading-none tracking-[-0.04em] lg:text-[34px]">Termin wählen</h3>
         <span className="text-[14px] leading-[1.4] text-navy/60 lg:text-[15px]">
-          60 Min. · Video oder Telefon · kostenfrei
+          30 Min. · Video oder Telefon · kostenfrei
         </span>
       </div>
 

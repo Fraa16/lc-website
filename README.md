@@ -43,7 +43,7 @@ from 900px the desktop design (content max-width 1280px).
 
 ## Booking, forms & legal pages
 
-- **Booking:** the shared 60-minute Calendly event
+- **Booking:** the shared 30-minute Calendly event
   (`https://calendly.com/beratung-leibinn-consulting/60min`, the same link on every
   Leibinn site) behind a click-to-load consent step: nothing is requested from
   Calendly before the visitor clicks "Kalender laden". `VITE_CALENDLY_URL` can override it.

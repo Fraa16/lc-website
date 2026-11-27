@@ -62,7 +62,7 @@ export default function HeroSection() {
             </div>
           </div>
           <span className="hidden text-[12px] font-semibold uppercase leading-[1.4] tracking-[0.08em] text-navy/60 lg:inline">
-            60 Min. · Video oder Telefon · kostenfrei
+            30 Min. · Video oder Telefon · kostenfrei
           </span>
         </div>
 
@@ -99,7 +99,7 @@ export default function HeroSection() {
         </button>
         <div className="mt-4 flex items-center justify-between sm:max-w-[420px] lg:hidden">
           <span className="text-[11px] font-semibold uppercase leading-[1.4] tracking-[0.08em] text-navy/60">
-            60 Min. · Video oder Telefon
+            30 Min. · Video oder Telefon
           </span>
           <button
             type="button"
@@ -198,7 +198,7 @@ function TrustRow() {
           ))}
         </span>
         <span className="flex flex-col gap-1">
-          <span className="whitespace-nowrap text-[15px] font-medium leading-none lg:text-[16px]">55+ Mandanten</span>
+          <span className="whitespace-nowrap text-[15px] font-medium leading-none lg:text-[16px]">150+ Mandanten</span>
           <span className="text-[13px] leading-[1.3] text-navy/60">vertrauen auf unsere Beratung</span>
         </span>
       </div>
